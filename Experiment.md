@@ -2,6 +2,7 @@
 
 To evaluate the drawing capabilities of the `turtlesim_agent`, we defined 10 levels of shape complexity. The table below presents how each LLM agent performs shape drawing via natural language prompts in turtlesim. 
 
+
 | Level | Shape                            | gpt-4o-mini | gemini-2.0-flash | mistral | claude-3-opus |
 |-------|----------------------------------|-------------|------------------|---------|----------------|
 | 1     | Circle                           | —           | —                | —       | —              |
@@ -11,7 +12,7 @@ To evaluate the drawing capabilities of the `turtlesim_agent`, we defined 10 lev
 | 2     | Parallelogram                    | —           | —                | —       | —              |
 | 2     | Pentagon                         | —           | —                | —       | —              |
 | 3     | Ellipse                          | —           | —                | —       | —              |
-| 3     | Star shape made of lines        | ⭕ | —                | —       | —              |
+| 3     | Star shape made of lines        | [⭕](https://github.com/user-attachments/assets/684657d4-5b0c-4b1e-b375-7bb626484ae2) | —                | —       | —              |
 | 3     | Circle inside a triangle         | —           | —                | —       | —              |
 | 4     | Hexagon                          | —           | —                | —       | —              |
 | 4     | Octagon                          | —           | —                | —       | —              |
